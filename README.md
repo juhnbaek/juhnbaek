@@ -43,7 +43,7 @@
 <br>
 
 <p align="center">
-  <a href="https://www.last.fm/user/vendanski">
+  <a href="https://www.last.fm/user/ungratefulgreed">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xau55gmj5ufec2bl4hbxh2zl24&cover_image=true&theme=novatorem&show_offline=false&background_color=07A196&interchange=false&profanity=false&bar_color=C50121&bar_color_cover=false">
 
 <div align="center">
