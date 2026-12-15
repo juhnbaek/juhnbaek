@@ -15,7 +15,7 @@
         <div align="center">
 <sub> ${\color{#654f5b}\textsf{even}}$ ㅤㅤ ${\color{#654f5b}\textsf{if its}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{for the best}}$ </sub>
 
-<sub> [atabook](https://chiikawaop.atabook.org)ㅤ✧ㅤ[strawpage](https://httpspombunsstrawpage.straw.page)ㅤ[COMMS](https://commscoding.straw.page)
+<sub> [atabook](https://chiikawaop.atabook.org)ㅤ✧ㅤ[strawpage](https://httpspombunsstrawpage.straw.page)
 <br>
 </table>
 
