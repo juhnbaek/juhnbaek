@@ -1,16 +1,50 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**juhnbaek/juhnbaek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![](https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic)
 
-Here are some ideas to get you started:
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/image-f983-gradientmap.pro.png" width="205">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-7e59-gradientmap.pro.png" width="150">
+<br>
+<br>
+
+  <table>
+    <tr>      
+      <td>
+        <div align="center">
+<sub> ${\color{#654f5b}\textsf{even}}$ ㅤㅤ ${\color{#654f5b}\textsf{if its}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{for the best}}$ </sub>
+
+<sub> [atabook](https://chiikawaop.atabook.org)ㅤ✧ㅤ[strawpage](https://httpspombunsstrawpage.straw.page)
+<br>
+</table>
+
+<details>
+<summary><sub> ${\color{#AD9684}\textsf{ponytown awards}}$ </sub></summary>
+<br>
+
+<sub>[pt-stars](https://github.com/pt-stars)ㅤ[pt-fashion](https://github.com/pt-fashion)ㅤ[pt-relationships](https://github.com/pt-relationships)ㅤ[ponytownyumeshippers](https://github.com/ponytownyumeshippers)ㅤ[pt-heavyfictkin](https://github.com/pt-heavyfictkin)ㅤ[ponytowns-rewards](https://github.com/Ponytowns-rewards)
+[pt-everypony](https://github.com/pt-everypony)ㅤ[marvelous-pt](https://github.com/marvelous-pt)ㅤ[THE-TEMPIST](https://github.com/THE-TEMPIST)
+[juminotown](https://github.com/juminotown) 
+[pt-of-christmas](https://github.com/PT-OF-CHRISTMAS)ㅤ[pt-fandom](https://github.com/pt-fandom) </sub>
+
+<sub> ${\color{#654f5b}\textsf{pt's red-haired}}$ ㅤㅤ ${\color{#654f5b}\textsf{shanks and}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{chiikawa(lil bit luffy)}}$ </sub>
+<br>
+
+<sub> @URAHARA-KI and @CATAL0G is my old user</sub>
+</details>
+
+<details>
+<summary><sub> ${\color{#AD9684}\textsf{about me}}$ </sub></summary>
+<br>
+
+<sub> hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not much of talkative person but meh, im always afk so w2i me ( slow respon / late resp ). please, do not act weird to me bcz im uncomfortable w it oke?. please, do not copy my skins or my style.</sub>
+</details>
+<br>
+
+<p align="center">
+  <a href="https://www.last.fm/user/vendanski">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xau55gmj5ufec2bl4hbxh2zl24&cover_image=true&theme=novatorem&show_offline=false&background_color=07A196&interchange=false&profanity=false&bar_color=C50121&bar_color_cover=false">
+
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-2031-gradientmap.pro.png" width="350">
