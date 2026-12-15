@@ -31,7 +31,7 @@
 <sub> ${\color{#654f5b}\textsf{pt's red-haired}}$ ㅤㅤ ${\color{#654f5b}\textsf{shanks and}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{chiikawa(lil bit luffy)}}$ </sub>
 <br>
 
-<sub> @URAHARA-KI and @CATAL0G is my old user</sub>
+<sub> @URAHARA-KI and @CATAL0G is my old user and @princezammies is my old username (bcz i change it sorry guys😭)</sub>
 </details>
 
 <details>
