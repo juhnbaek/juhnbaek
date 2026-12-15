@@ -2,10 +2,10 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic)
 
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/image-f983-gradientmap.pro.png" width="205">
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/1000446247_pixian_ai.png" width="205">
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/image-7e59-gradientmap.pro.png" width="150">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000446450_pixian_ai.png" width="150">
 <br>
 <br>
 
@@ -45,6 +45,3 @@
 <p align="center">
   <a href="https://www.last.fm/user/ungratefulgreed">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xau55gmj5ufec2bl4hbxh2zl24&cover_image=true&theme=novatorem&show_offline=false&background_color=07A196&interchange=false&profanity=false&bar_color=C50121&bar_color_cover=false">
-
-<div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/image-2031-gradientmap.pro.png" width="350">
