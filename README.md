@@ -5,13 +5,8 @@
 <img align="center" src="https://file.garden/aw08Xdm52apO31hN/1000446247_pixian_ai.png" width="205">
 
 <div align="center">
-<table>
-    <tr>      
-      <td>
-        <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000446454_pixian_ai.png" width="150">
 <br>
-</table>
 
 <br>
 <br>
