@@ -38,8 +38,8 @@
         <div align="center">
 
 <sub> @URAHARA-KI and @CATAL0G is my old user and @princezammies is my old username (bcz i change it sorry guys😭)</sub>
-</details>
 </table>
+</details>
 
 <details>
 <summary><sub> ${\color{#AD9684}\textsf{♡}}$ </sub></summary>
