@@ -13,11 +13,11 @@
 </table>
 
 <a href="https://chiikawaop.atabook.org">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000446480_pixian_ai.png" width="75">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000446480_pixian_ai.png" width="30">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://httpspombunsstrawpage.straw.page">
-    <img src="https://file.garden/aw08Xdm52apO31hN/1000446479_pixian_ai.png" width="75"></a>
+    <img src="https://file.garden/aw08Xdm52apO31hN/1000446479_pixian_ai.png" width="30"></a>
 
 <details>
 <summary><sub> ${\color{#AD9684}\textsf{ponytown awards}}$ </sub></summary>
