@@ -4,13 +4,9 @@
 
 <img align="center" src="https://file.garden/aw08Xdm52apO31hN/1000446247_pixian_ai.png" width="205">
 
-<table>
-    <tr>      
-      <td>
-        <div align="center">
+<div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000446454_pixian_ai.png" width="150">
 <br>
-</table>
 
 <a href="https://chiikawaop.atabook.org">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000446480_pixian_ai.png" width="30">
