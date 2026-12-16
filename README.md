@@ -41,10 +41,9 @@
 
 <sub> [transadori](https://github.com/transadori)ㅤ[toewrestlergod3000](https://github.com/toewrestlergod3000)ㅤ[cme-o](https://github.com/cme-o)ㅤ[FLY-PAPER-TRAP](https://github.com/FLY-PAPER-TRAP)ㅤ[f1refist](https://github.com/f1refist)ㅤ[xaoxly](https://github.com/xaoxly)ㅤ[c-p3usion](https://github.com/c-p3usion)ㅤ[chalazias](https://github.com/chalazias)ㅤ[denguemon](https://github.com/denguemon)ㅤ[YourLazynini](https://github.com/YourLazynini)</sub>
 </details>
-<br>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/image-700f-gradientmap.pro.png" width="95">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-700f-gradientmap.pro.png" width="35">
 
 <p align="center">
   <a href="https://open.spotify.com/user/31iuofs5gt54xgqidctfe6mgmlqe?si=ItB9IcHGQJ6gZ5CeOyD5pg&utm_source=copy-link&sci=spotify%3Acard-config%3A05wV1gWmNhPUfE6d7RJrVL">
