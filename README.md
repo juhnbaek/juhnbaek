@@ -43,7 +43,7 @@
 </details>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/image-700f-gradientmap.pro.png" width="35">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-700f-gradientmap.pro.png" width="45">
 
 <p align="center">
   <a href="https://open.spotify.com/user/31iuofs5gt54xgqidctfe6mgmlqe?si=ItB9IcHGQJ6gZ5CeOyD5pg&utm_source=copy-link&sci=spotify%3Acard-config%3A05wV1gWmNhPUfE6d7RJrVL">
