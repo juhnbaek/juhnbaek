@@ -39,7 +39,7 @@
 <summary><sub> ${\color{#AD9684}\textsf{about me}}$ </sub></summary>
 <br>
 
-<sub> hello, uh im a nice person and i dont bite basically im oke w c+h/cuds. im not much of talkative person but meh, im always afk so w2i me ( slow respon / late resp ). please, do not act weird to me bcz im uncomfortable w it oke?. please, do not copy my skins or my style.</sub>
+<sub> [transadori](https://github.com/transadori)ㅤ[toewrestlergod3000](https://github.com/toewrestlergod3000)ㅤ[cme-o](https://github.com/cme-o)ㅤ[f1refist](https://github.com/f1refist)ㅤ[xaoxly](https://github.com/xaoxly)ㅤ[c-p3usion](https://github.com/c-p3usion)ㅤ[chalazias](https://github.com/chalazias)ㅤ[denguemon](https://github.com/denguemon)ㅤ[YourLazynini](https://github.com/YourLazynini)</sub>
 </details>
 <br>
 
