@@ -43,5 +43,5 @@
 <br>
 
 <p align="center">
-  <a href="https://www.last.fm/user/ungratefulgreed">
+  <a href="https://open.spotify.com/user/31iuofs5gt54xgqidctfe6mgmlqe?si=ItB9IcHGQJ6gZ5CeOyD5pg&utm_source=copy-link&sci=spotify%3Acard-config%3A05wV1gWmNhPUfE6d7RJrVL">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xau55gmj5ufec2bl4hbxh2zl24&cover_image=true&theme=novatorem&show_offline=false&background_color=07A196&interchange=false&profanity=false&bar_color=C50121&bar_color_cover=false">
