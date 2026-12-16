@@ -9,7 +9,6 @@
 <br>
 
 <br>
-<br>
 
 <a href="https://chiikawaop.atabook.org">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000446480_pixian_ai.png" width="30">
