@@ -1,16 +1,12 @@
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/1000447000_pixian_ai.png" width="250">
+<img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000447000_pixian_ai.png" width="250">
 
 <div align="center">
-<table>
-  <tr>
-   <td><br>   <sub>  ⠀ ⠀ juhnbaek or Jess ⠀♡ ⠀</sub>⠀ ⠀ <br>
+   <sub>  ⠀ ⠀ juhnbaek or Jess ⠀♡ ⠀</sub>⠀ ⠀ <br>
  ⠀<sub> he/they/she </sub>⠀⠀<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic"><br>
       ⠀ ⠀ <sub>⠀ftm / transmasc<br>   ⠀💥 ⠀  INTJ caring beta </sub> <br>
      ⠀ <sub> basic DNIS, iwec -15 </sub> <br>
      <p align="center">
  <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub>
-  </tr>
-</table>
 
 <br>
 
