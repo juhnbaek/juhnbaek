@@ -6,9 +6,7 @@
 
 <div align="center">
 
-<sub> ${\color{#654f5b}\textsf{pt's red-haired}}$ ㅤㅤ ${\color{#654f5b}\textsf{shanks and}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{chiikawa(lil bit luffy)}}$ </sub>
-
-<sub> ${\color{#654f5b}\textsf{pt's red-haired}}$ ㅤㅤ ${\color{#654f5b}\textsf{shanks and}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{chiikawa(lil bit luffy)}}$ </sub>
+<sub> ${\color{#654f5b}\textsf{insert info}}$ ㅤㅤ ${\color{#654f5b}\textsf{insert info}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{insert info}}$ </sub>
 
 <br>
 
@@ -41,16 +39,6 @@
 </details>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/image-8c07-gradientmap.pro.png" width="65">
-
-<p align="center">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xau55gmj5ufec2bl4hbxh2zl24&cover_image=true&theme=novatorem&show_offline=false&background_color=07A196&interchange=false&profanity=false&bar_color=C50121&bar_color_cover=false">
-
-<div align="center">
-
-<img src="https://file.garden/aw08Xdm52apO31hN/image-2017-gradientmap.pro.png" width="150">
-
-<sub> ${\color{#654f5b}\textsf{you're}}$ ㅤㅤ ${\color{#654f5b}\textsf{beautiful}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{ㅤyou're full of shit.}}$ </sub>
 
 <img src="https://file.garden/aw08Xdm52apO31hN/1000446844_pixian_ai.png" width="350">
 <br>
