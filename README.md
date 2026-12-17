@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic)
 
-<img align="left" src="https://file.garden/aw08Xdm52apO31hN/image-05ca-gradientmap.pro.png" width="250">
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/image-05ca-gradientmap.pro.png" width="250">
 
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000446454_pixian_ai.png" width="155">
