@@ -1,4 +1,4 @@
-<img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000447000_pixian_ai.png" width="250">
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/1000447000_pixian_ai.png" width="250">
 
 <div align="center">
 <table>
