@@ -56,9 +56,9 @@
 
 <div align="center">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/1000446844_pixian_ai.png" width="350">
-<br>
-
 <img src="https://file.garden/aw08Xdm52apO31hN/image-2017-gradientmap.pro.png" width="150">
 
 <sub> ${\color{#654f5b}\textsf{you're}}$ ㅤㅤ ${\color{#654f5b}\textsf{beautiful}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{ㅤyou're full of shit.}}$ </sub>
+
+<img src="https://file.garden/aw08Xdm52apO31hN/1000446844_pixian_ai.png" width="350">
+<br>
