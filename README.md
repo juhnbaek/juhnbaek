@@ -47,3 +47,7 @@
 <br>
 
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/1000447002_pixian_ai.png" width="150">
+
+<sub> ${\color{#654f5b}\textsf{insert info}}$ ㅤㅤ ${\color{#654f5b}\textsf{insert info}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{chiikawa(insert info}}$ </sub>
+
+<sub> ${\color{#654f5b}\textsf{insert info}}$ ㅤㅤ ${\color{#654f5b}\textsf{insert info}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{insert info}}$ </sub>
