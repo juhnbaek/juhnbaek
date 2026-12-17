@@ -8,7 +8,7 @@
       ⠀ ⠀ <sub>⠀ftm / transmasc<br>   ⠀💥 ⠀  INTJ caring beta </sub> <br>
      ⠀ <sub> basic DNIS, iwec -15 </sub> <br>
      <p align="center">
-     <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br>
+ <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub>
   </tr>
 </table>
 
