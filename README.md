@@ -1,12 +1,16 @@
-<div align="center">
-
-![](https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic)
-
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000447000_pixian_ai.png" width="250">
 
 <div align="center">
-
-<sub> ${\color{#654f5b}\textsf{insert info}}$ ㅤㅤ ${\color{#654f5b}\textsf{insert info}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{insert info}}$ </sub>
+<table>
+  <tr>
+   <td><br>      ⠀ ⠀ juhnbaek or Jess ⠀♡ ⠀ ⠀ ⠀ <br>
+ ⠀ he/they/she⠀⠀<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic"><br>
+      ⠀ ⠀ ⠀ftm / transmasc<br>   ⠀💥 ⠀  INTJ caring beta<br>
+     ⠀   basic DNIS, iwec -15<br>
+     <p align="center">
+     <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br>
+  </tr>
+</table>
 
 <br>
 
