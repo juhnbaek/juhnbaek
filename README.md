@@ -5,19 +5,11 @@
 <img align="left" src="https://file.garden/aw08Xdm52apO31hN/1000447000_pixian_ai.png" width="250">
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000446454_pixian_ai.png" width="155">
-<br>
 
-<br>
+<sub> ${\color{#654f5b}\textsf{pt's red-haired}}$ ㅤㅤ ${\color{#654f5b}\textsf{shanks and}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{chiikawa(lil bit luffy)}}$ </sub>
 
-<a href="https://chiikawaop.atabook.org">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000446480_pixian_ai.png" width="30">
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://httpspombunsstrawpage.straw.page">
-    <img src="https://file.garden/aw08Xdm52apO31hN/1000446479_pixian_ai.png" width="35"></a>
+<sub> ${\color{#654f5b}\textsf{pt's red-haired}}$ ㅤㅤ ${\color{#654f5b}\textsf{shanks and}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{chiikawa(lil bit luffy)}}$ </sub>
 
-<br>
 <br>
 
 <details>
