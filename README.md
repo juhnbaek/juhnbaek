@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic)
 
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/1000446839_pixian_ai.png" width="250">
+<img align="center" src="https://file.garden/aw08Xdm52apO31hN/image-05ca-gradientmap.pro.png" width="250">
 
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000446454_pixian_ai.png" width="155">
@@ -49,7 +49,7 @@
 </details>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/1000446838_pixian_ai.png" width="65">
+<img src="https://file.garden/aw08Xdm52apO31hN/image-8c07-gradientmap.pro.png" width="65">
 
 <p align="center">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xau55gmj5ufec2bl4hbxh2zl24&cover_image=true&theme=novatorem&show_offline=false&background_color=07A196&interchange=false&profanity=false&bar_color=C50121&bar_color_cover=false">
