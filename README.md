@@ -12,7 +12,7 @@
      ⠀ <sub> basic DNIS, iwec -15 </sub> 
 <br>
      <p align="center">
- <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub>
+ <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub> <img src="https://file.garden/aw08Xdm52apO31hN/6ceef49a7733c32be143fc8111392312.gif" width="30" alt="juhnbaek">
 
 <details>
 <summary><sub> ${\color{#000000}\textsf{ponytown awards}}$ </sub></summary>
