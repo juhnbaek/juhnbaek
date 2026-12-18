@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/afc966b91eeec83eec99b83ef684fdb7.gif" width="35" alt="juhnbaek"> <sub> ${\color{#000000}\textsf{insert info}}$ </sub>
+<img src="https://file.garden/aw08Xdm52apO31hN/afc966b91eeec83eec99b83ef684fdb7.gif" width="30" alt="juhnbaek"> <sub> ${\color{#000000}\textsf{insert info}}$ </sub>
 <br>
 <br>
 
