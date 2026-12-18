@@ -17,6 +17,11 @@
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/6ceef49a7733c32be143fc8111392312.gif" width="30" alt="juhnbaek">
 
+<div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/b4a0fb4276cd962f9f78f8c496d4789f.jpg" width="45">
+
+<sub> ${\color{#000000}\textsf{cute beomran}}$ </sub>
+
 <details>
 <summary><sub> ${\color{#000000}\textsf{ponytown awards}}$ </sub></summary>
 <br>
@@ -38,7 +43,5 @@
 </table>
 </details>
 
-<div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/b4a0fb4276cd962f9f78f8c496d4789f.jpg" width="45">
-
-<sub> ${\color{#000000}\textsf{cute beomran}}$ </sub>
+<br>
+<br>
