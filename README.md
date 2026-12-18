@@ -13,8 +13,6 @@
      <p align="center">
  <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub>
 
-<br>
-
 <details>
 <summary><sub> ${\color{#000000}\textsf{ponytown awards}}$ </sub></summary>
 <br>
