@@ -37,7 +37,6 @@
 <sub> @URAHARA-KI and @CATAL0G is my old user and @princezammies is my old username (bcz i change it sorry guys😭)</sub>
 </table>
 </details>
-<br>
 
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/b4a0fb4276cd962f9f78f8c496d4789f.jpg" width="45">
