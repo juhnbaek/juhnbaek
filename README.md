@@ -9,7 +9,8 @@
    <sub>  ⠀ ⠀ juhnbaek or Jess ⠀♡ ⠀</sub>⠀ ⠀ <br>
  ⠀<sub> he/they/she </sub>⠀⠀<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic"><br>
       ⠀ ⠀ <sub>⠀ftm / transmasc<br>   ⠀💥 ⠀  INTJ caring beta </sub> <br>
-     ⠀ <sub> basic DNIS, iwec -15 </sub> <br>
+     ⠀ <sub> basic DNIS, iwec -15 </sub> 
+
      <p align="center">
  <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub>
 
