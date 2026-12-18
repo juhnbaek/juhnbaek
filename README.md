@@ -11,7 +11,6 @@
     <tr>      
       <td>
         <div align="center">
-<div align="center">
    <sub>  ⠀ ⠀ juhnbaek or Jess ⠀♡ ⠀</sub>⠀ ⠀ <br>
  ⠀<sub> he/they/she </sub>⠀⠀<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic"><br>
       ⠀ ⠀ <sub>⠀ftm / transmasc<br>   ⠀💥 ⠀  INTJ caring beta </sub> <br>
