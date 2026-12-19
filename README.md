@@ -3,6 +3,7 @@
 <br>
 <br>
 
+<p align="center">
 <table align="center">
 <tr>
   <td valign="top">
