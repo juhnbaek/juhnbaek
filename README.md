@@ -64,3 +64,7 @@
   </td>
 </tr>
 </table>
+
+<br>
+
+<sub> ${\color{#000000}\textsf{insert info}}$ </sub> <img src="https://file.garden/aw08Xdm52apO31hN/59ac0db6c586e04cc1eb81c76bc11581.gif" width="35">
