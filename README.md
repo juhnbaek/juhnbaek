@@ -50,9 +50,6 @@
 </table>
 </details>
 
-<br>
-<br>
-
 <table align="center">
 <tr>
   <td valign="top">
