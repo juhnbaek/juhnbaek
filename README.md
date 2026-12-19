@@ -3,10 +3,12 @@
 <br>
 <br>
 
-<img align="center" src="https://file.garden/aw08Xdm52apO31hN/81113e1199d84e787ece4cf2b8b3966a.jpg" width="253">
-<br>
-<br>
-
+<table align="center">
+<tr>
+  <td valign="top">
+    <img src="https://file.garden/aw08Xdm52apO31hN/81113e1199d84e787ece4cf2b8b3966a.jpg" width=160>
+  </td>
+  <td>
 <div align="center">
    <sub>  ⠀ ⠀ juhnbaek or Jess ⠀♡ ⠀</sub>⠀ ⠀ <br>
  ⠀<sub> he/they/she </sub>⠀⠀<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic"><br>
@@ -15,6 +17,9 @@
 <br>
      <p align="center">
  <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub>
+  </td>
+</tr>
+</table>
 
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/6ceef49a7733c32be143fc8111392312.gif" width="30" alt="juhnbaek">
