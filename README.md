@@ -53,12 +53,12 @@
 <table align="center">
 <tr>
   <td valign="top">
-    <img src="https://file.garden/aw08Xdm52apO31hN/e14d51bf8cc8b92e0c5124a3735a8372.jpg" width=165>
+    <img src="https://file.garden/aw08Xdm52apO31hN/e14d51bf8cc8b92e0c5124a3735a8372.jpg" width=250>
   </td>
   <td>
 
 <div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/fa76e75f4544b149c04678b5ab9daaf9.jpg" width="150">
+<img src="https://file.garden/aw08Xdm52apO31hN/fa76e75f4544b149c04678b5ab9daaf9.jpg" width="100">
 
 <sub> ${\color{#654f5b}\textsf{insert info}}$ ㅤㅤ ${\color{#654f5b}\textsf{insert info}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{insert info}}$ </sub>
   </td>
