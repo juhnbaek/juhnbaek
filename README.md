@@ -21,11 +21,6 @@
 </tr>
 </table>
 
-<div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/4e8b385ca62641215bdc53652a366431.jpg" width="50">
-
-<sub> ${\color{#000000}\textsf{cute beomran}}$ </sub>
-
 <details>
 <summary><sub> ${\color{#000000}\textsf{ponytown awards}}$ </sub></summary>
 <br>
