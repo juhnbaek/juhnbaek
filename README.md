@@ -17,6 +17,9 @@
 <br>
      <p align="center">
  <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub>
+<br>
+
+<img src="https://file.garden/aw08Xdm52apO31hN/image-6d92-gradientmap.pro.png" width=50>
   </td>
 </tr>
 </table>
