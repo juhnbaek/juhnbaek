@@ -22,7 +22,7 @@
 </table>
 
 <div align="center">
-${\color{#000000}\textsf{insert info}}$ </sub> <img src="https://file.garden/aw08Xdm52apO31hN/23ed24dce236a3c2414f98f830a603f1.gif" width="30" alt="juhnbaek">
+<sub> ${\color{#000000}\textsf{insert info}}$ </sub> <img src="https://file.garden/aw08Xdm52apO31hN/23ed24dce236a3c2414f98f830a603f1.gif" width="30" alt="juhnbaek">
 
 <details>
 <summary><sub> ${\color{#000000}\textsf{ponytown awards}}$ </sub></summary>
