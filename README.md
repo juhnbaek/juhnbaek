@@ -49,14 +49,3 @@
 <sub> @URAHARA-KI and @CATAL0G is my old user and @princezammies is my old username (bcz i change it sorry guys😭)</sub>
 </table>
 </details>
-
-<br>
-<br>
-
-<br>
-<br>
-
-<div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/4e8b385ca62641215bdc53652a366431.jpg" width="50">
-
-<sub> ${\color{#000000}\textsf{cute beomran}}$ </sub>
