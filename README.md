@@ -15,7 +15,7 @@ wip basically
 </tr>
 </table>
 
-<div align="center">
+<div align="left">
 <sub> ${\color{#000000}\textsf{insert info}}$ </sub> <img src="https://file.garden/aw08Xdm52apO31hN/23ed24dce236a3c2414f98f830a603f1.gif" width="30" alt="juhnbaek">
 <br>
 <br>
