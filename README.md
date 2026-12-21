@@ -1,13 +1,4 @@
 <div align="center">
-<details>
-<summary><sub> info </sub></summary>
-<br>
-
-<sub> you call that ridiculous? seriously?? lmfao if you see some of their dni list that put "pedophile" you can't just make a mess or an argument that you mess it up even if it is your problem😭 just say u dont want to see me bro or just block me just bcs that i put "pedophile" in dni list when im not okay w it or uncomfortable w it oke🫩🫩 </sub>
-</details>
-<br>
-
-<div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/99babd603ba2f06304fab44d5108d47f.gif" width="30" alt="juhnbaek"> <sub> ${\color{#000000}\textsf{insert info}}$ </sub>
 <br>
 <br>
