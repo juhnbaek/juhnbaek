@@ -20,6 +20,7 @@ wip basically
 <br>
 <br>
 
+<div align="center">
 <details>
 <summary><sub> ${\color{#000000}\textsf{ponytown awards}}$ </sub></summary>
 <br>
