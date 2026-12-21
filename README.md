@@ -1,3 +1,4 @@
+<div align="center">
 <details>
 <summary><sub> info </sub></summary>
 <br>
