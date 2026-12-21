@@ -33,7 +33,6 @@
 
 <img src="https://file.garden/aw08Xdm52apO31hN/1000448483_pixian_ai.png" width="95">
 <br>
-<br>
 
 <div align="center">
 <details>
