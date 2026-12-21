@@ -3,10 +3,11 @@
 <br>
 <br>
 
-<table align="center">
-<tr>
-  <td valign="top">
-    <img src="https://file.garden/aw08Xdm52apO31hN/1000448484_pixian_ai.png" width=250>
+  <table>
+    <tr>      
+      <td>
+        <div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000448484_pixian_ai.png" width=250>
 <br>
 
 <sub> juhnbaek / jess . 16 yo </sub> <br>
