@@ -1,4 +1,4 @@
-<div align="left">
+<div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/c82ae6a51dbc491430f120ea374e1308.gif" width="30" alt="juhnbaek"> <sub> ${\color{#000000}\textsf{insert info}}$ </sub>
 <br>
 <br>
@@ -22,13 +22,15 @@
 </tr>
 </table>
 
-<div align="left">
+<div align="center">
 <sub> ${\color{#000000}\textsf{insert info}}$ </sub> <img src="https://file.garden/aw08Xdm52apO31hN/bf3792b9f21794a896ef75658dfda670.gif" width="30" alt="juhnbaek">
 <br>
 <br>
 
 <div align="center">
-<sub> ${\color{#8D9E28}\textsf{ace}}$ ㅤㅤ ${\color{#8D9E28}\textsf{or}}$  ㅤㅤㅤ ${\color{#8D9E28}\textsf{dominic}}$ </sub>
+<sub> ${\color{#8D9E28}\textsf{insert info}}$ ㅤㅤ ${\color{#8D9E28}\textsf{insert info}}$  ㅤㅤㅤ ${\color{#8D9E28}\textsf{insert info}}$ </sub>
+<br>
+<br>
 
 <div align="center">
 <details>
