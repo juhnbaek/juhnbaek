@@ -18,7 +18,6 @@
 <br>
 
 <sub> [Atabook](https://chiikawaop.atabook.org)ㅤ🥞ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
-<br>
 
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000448481_pixian_ai.png" width="95">
