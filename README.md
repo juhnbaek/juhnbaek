@@ -8,7 +8,11 @@
     <img src="https://file.garden/aw08Xdm52apO31hN/1000448484_pixian_ai.png" width=250>
 <br>
 
-wip basically
+juhnbaek / jess . 16 yo  <br>
+ㅤftmㅤ♡ㅤhe they she
+<br>ㅤㅤㅤasexual aroace transmasc
+<sub> ${\color{#000000}\textsf{basic dnis, -15 iwec}}$ </sub> <br>
+semi active ♡ afk always ( w2i )
   </td>
 </tr>
 </table>
