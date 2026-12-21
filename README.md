@@ -28,6 +28,9 @@
 <br>
 
 <div align="center">
+<sub> ${\color{#8D9E28}\textsf{ace}}$ ㅤㅤ ${\color{#8D9E28}\textsf{or}}$  ㅤㅤㅤ ${\color{#8D9E28}\textsf{dominic}}$ </sub>
+
+<div align="center">
 <details>
 <summary><sub> ${\color{#000000}\textsf{ponytown awards}}$ </sub></summary>
 <br>
