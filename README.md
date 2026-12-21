@@ -9,8 +9,6 @@
 <br>
 
 wip basically
-
-<img src="https://file.garden/aw08Xdm52apO31hN/image-6d92-gradientmap.pro.png" width=50>
   </td>
 </tr>
 </table>
