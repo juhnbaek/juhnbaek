@@ -6,18 +6,10 @@
 <table align="center">
 <tr>
   <td valign="top">
-    <img src="https://file.garden/aw08Xdm52apO31hN/image-91d1-gradientmap.pro.png" width=250>
-  </td>
-  <td>
-<div align="center">
-   <sub>  ⠀ ⠀ juhnbaek or Jess ⠀♡⠀16 yo. </sub>⠀ ⠀ <br>
- ⠀<sub> he/they/she </sub>⠀⠀<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=기본법&color=000000&style=plastic"><br>
-      ⠀ ⠀ <sub>⠀ftm / transmasc<br>   ⠀💥 ⠀  INTJ caring beta </sub> <br>
-     ⠀ <sub> basic DNIS, iwec -15 </sub> 
+    <img src="https://file.garden/aw08Xdm52apO31hN/1000448484_pixian_ai.png" width=250>
 <br>
-     <p align="center">
- <sub>  <br> <a href= "https://httpspombunsstrawpage.straw.page">strawpage</a>⠀  <a href="https://chiikawaop.atabook.org">atabook</a><br> </sub>
-<br>
+
+wip basically
 
 <img src="https://file.garden/aw08Xdm52apO31hN/image-6d92-gradientmap.pro.png" width=50>
   </td>
