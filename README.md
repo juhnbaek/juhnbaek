@@ -8,11 +8,11 @@
     <img src="https://file.garden/aw08Xdm52apO31hN/1000448484_pixian_ai.png" width=250>
 <br>
 
-juhnbaek / jess . 16 yo  <br>
-ㅤftmㅤ♡ㅤhe they she
-<br>ㅤㅤㅤasexual aroace transmasc
+<sub> juhnbaek / jess . 16 yo </sub> <br>
+ㅤ<sub> ftmㅤ♡ㅤhe they she </sub>
+<br>ㅤㅤ<sub>ㅤasexual aroace transmasc </sub>
 <sub> ${\color{#000000}\textsf{basic dnis, -15 iwec}}$ </sub> <br>
-semi active ♡ afk always ( w2i )
+<sub> semi active ♡ afk always ( w2i ) </sub>
   </td>
 </tr>
 </table>
