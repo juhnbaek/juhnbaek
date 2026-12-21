@@ -8,6 +8,7 @@
     <img src="https://file.garden/aw08Xdm52apO31hN/1000448484_pixian_ai.png" width=250>
 <br>
 
+<div align="center">
 <sub> juhnbaek / jess . 16 yo </sub> <br>
 ㅤ<sub> ftmㅤ♡ㅤhe they she </sub>
 <br>ㅤㅤ<sub>ㅤasexual aroace transmasc </sub>
