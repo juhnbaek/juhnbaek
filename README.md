@@ -9,7 +9,7 @@
 <img src="https://file.garden/aw08Xdm52apO31hN/1000449334_pixian_ai.png" width="255">
 
 <div align="center">
-<sub> [sprout](https://juhnbaek.sprout.spot) ㅤlovemail </sub>
+<sub> lovemail </sub>
 <br>
 <br>
 
