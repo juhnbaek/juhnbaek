@@ -23,7 +23,7 @@
 [juminotown](https://github.com/juminotown) 
 [pt-of-christmas](https://github.com/PT-OF-CHRISTMAS)ㅤ[pt-fandom](https://github.com/pt-fandom)ㅤ[ponytown-collective](https://github.com/PonyTown-collective)ㅤ[pt-liminal-titles](https://github.com/PT-LIMINAL-TITLES) </sub>
 
-<sub> pt's red-haired shanks & fictkins </sub>
+<sub> fictkin's / pt's red-haired shanks </sub>
 <br>
 
 <table>
