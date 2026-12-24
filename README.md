@@ -1,8 +1,12 @@
+<div align="left">
+
+<sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
+
 <div align="center">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000449334_pixian_ai.png" width="200">
 
-<sub> wip </sub>
-
-<sub> [Atabook](https://chiikawaop.atabook.org)ㅤ🥞ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
+<div align="right">
+<sub> lovemailㅤrentry </sub>
 <br>
 
 <div align="center">
