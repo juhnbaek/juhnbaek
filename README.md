@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=Equations%20Solved&color=2B4A67"style="margin-bottom:5px;"/><br>
+
 <div align="left">
 
 <sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
