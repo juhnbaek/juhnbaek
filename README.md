@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=sweet%20dreams&color=2B4A67"style="margin-bottom:5px;"/><br>
+  <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=sweet%20dreams&color=000000"style="margin-bottom:5px;"/><br>
 
 <div align="left">
 
