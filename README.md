@@ -1,6 +1,3 @@
-<div align="center">
-<img src="https://file.garden/aw08Xdm52apO31hN/cf889965c8db4cace0467ba17cbab3f6.gif" width="305" height="90">
-
 <div align="left">
 
 <sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
