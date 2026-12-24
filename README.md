@@ -9,7 +9,7 @@
 <img src="https://file.garden/aw08Xdm52apO31hN/1000449334_pixian_ai.png" width="255">
 
 <div align="right">
-<sub> lovemailㅤ　[rentry](https://rentry.co/juhnbaek) </sub>
+<sub> [rentry](https://rentry.co/juhnbaek) ㅤlovemail </sub>
 <br>
 <br>
 
