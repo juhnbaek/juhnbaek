@@ -1,14 +1,12 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=sweet%20dreams&color=000000"style="margin-bottom:5px;"/><br>
-
-<div align="left">
+<br>
 
 <sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/1000449334_pixian_ai.png" width="255">
 
-<div align="center">
 <sub> lovemail </sub>
 <br>
 <br>
