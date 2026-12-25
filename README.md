@@ -9,7 +9,7 @@
 
 <sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 
-<sub> lovemail </sub>
+<sub> [lovemail](https://lovemail4oomfs.straw.page) </sub>
 <br>
 <br>
 
