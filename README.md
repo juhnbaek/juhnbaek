@@ -5,7 +5,7 @@
 <sub> yo idk when im going to rmk this bcz i keep redoin my theme bro wtf </sub>
 <br>
 
-<sub> add me on discord aka juhnbaek1e if you wanna chat w me oke? i dont bite guys come one bro </sub>
+<sub> add me on discord aka juhnbaek1e if you wanna chat w me oke? i dont bite guys come on bro </sub>
 
 <sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 
