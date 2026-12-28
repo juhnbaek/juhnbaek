@@ -49,3 +49,6 @@
 <sub> @URAHARA-KI and @CATAL0G is my old user and @princezammies is my old username </sub>
 </table>
 </details>
+
+<div align="center">
+<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450554_pixian_ai.png" width="355">
