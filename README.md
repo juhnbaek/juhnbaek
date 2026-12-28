@@ -13,6 +13,8 @@
 <a href="https://chiikawaop.atabook.org"><img height="75" src="https://file.garden/ay--j4PE-nGmAlZG/1000450555_pixian_ai.png" /></a>⠀<a href="https://httpspombunsstrawpage.straw.page"><img height="65" src="https://file.garden/ay--j4PE-nGmAlZG/1000450549_pixian_ai.png" /></a>⠀<a href="https://lovemail4oomfs.straw.page"><img height="75" src="https://file.garden/ay--j4PE-nGmAlZG/1000450556_pixian_ai.png" /></a>
 <br>
 
+<sub> ${\color{#FFFFFF}\textsf{creds by}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@txwan_wadd}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{on x}}$ </sub>
+
 <div align="center">
   <table>
     <tr>      
