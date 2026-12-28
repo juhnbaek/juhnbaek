@@ -1,8 +1,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=house%20of%20cards&color=000000"style="margin-bottom:5px;"/><br>
-<br>
 
-<sub> ${\color{#000000}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
+<sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
 
 <img src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" width="300">
 <br>
