@@ -6,10 +6,6 @@
 <img src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" width="300">
 <br>
 
-<sub> ↓ click for links ↓ </sub>
-<br>
-
-<div align="center">
 <sub> [atabook](https://chiikawaop.atabook.org) </sub>
 <br>
 
