@@ -10,7 +10,7 @@
 <br>
 
 <div align="center">
-<sub> [atabook](https://chiikawaop.atabook.org)ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
+<sub> [atabook](https://chiikawaop.atabook.org)ㅤㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 <br>
 
 <sub> [lovemail](https://lovemail4oomfs.straw.page) </sub>
