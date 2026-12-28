@@ -2,10 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=sweet%20dreams&color=000000"style="margin-bottom:5px;"/><br>
 <br>
 
-<sub> yo idk when im going to rmk this bcz i keep redoin my theme bro wtf </sub>
-<br>
-
-<sub> add me on discord aka juhnbaek1e if you wanna chat w me oke? i dont bite guys come on bro </sub>
+<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" width="200">
 
 <sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 
