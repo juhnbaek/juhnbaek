@@ -6,10 +6,7 @@
 <img src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" width="300">
 <br>
 
-<sub> [atabook](https://chiikawaop.atabook.org) </sub>
-<br>
-
-<sub> [strawpage](https://httpspombunsstrawpage.straw.page) </sub>
+<sub> [atabook](https://chiikawaop.atabook.org)  [strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 <br>
 
 <sub> ${\color{#FFFFFF}\textsf{creds by}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@txwan_wadd}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{on x}}$ </sub>
