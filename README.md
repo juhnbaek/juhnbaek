@@ -8,7 +8,6 @@
 
 <sub> [lovemail](https://lovemail4oomfs.straw.page) </sub>
 <br>
-<br>
 
 <div align="center">
   <table>
