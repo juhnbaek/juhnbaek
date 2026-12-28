@@ -2,13 +2,21 @@
   <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=house%20of%20cards&color=000000"style="margin-bottom:5px;"/><br>
 <br>
 
-<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" width="200">
+<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" width="300">
 
 <sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 
 <sub> [lovemail](https://lovemail4oomfs.straw.page) </sub>
 <br>
 <br>
+
+  <table>
+    <tr>      
+      <td>
+        <div align="center">
+<div align="center">
+<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450529_pixian_ai.png" width="250">
+</table>
 
 <div align="center">
 <details>
