@@ -10,7 +10,10 @@
 <br>
 
 <div align="center">
-<sub> [atabook](https://chiikawaop.atabook.org)ㅤㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
+<sub> [atabook](https://chiikawaop.atabook.org) </sub>
+<br>
+
+<sub> [strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 <br>
 
 <sub> ${\color{#FFFFFF}\textsf{creds by}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@txwan_wadd}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{on x}}$ </sub>
