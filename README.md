@@ -17,6 +17,10 @@
 <img src="https://file.garden/ay--j4PE-nGmAlZG/1000450529_pixian_ai.png" width="250">
 </table>
 
+<sub> ${\color{#FFFFFF}\textsf{with}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{the}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{beautiful boy}}$ </sub>
+
+<sub> ${\color{#FFFFFF}\textsf{that i}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{met}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{made in china}}$ </sub>
+
 <div align="center">
 <details>
 <summary><sub> ${\color{#000000}\textsf{ponytown awards}}$ </sub></summary>
