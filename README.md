@@ -20,6 +20,10 @@
 <sub> ${\color{#FFFFFF}\textsf{with}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{the}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{beautiful boy}}$ </sub>
 
 <sub> ${\color{#FFFFFF}\textsf{that i}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{met}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{made in china}}$ </sub>
+<br>
+
+<div align="center">
+<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450488_pixian_ai.png" width="100">
 
 <div align="center">
 <details>
