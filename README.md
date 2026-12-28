@@ -13,7 +13,6 @@
   <table>
     <tr>      
       <td>
-        <div align="center">
 <img src="https://file.garden/ay--j4PE-nGmAlZG/1000450529_pixian_ai.png" width="250">
 </table>
 
