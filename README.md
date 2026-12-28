@@ -9,6 +9,8 @@
 <sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
 <br>
 
+<sub> [lovemail](https://lovemail4oomfs.straw.page) </sub>
+
 <sub> ${\color{#FFFFFF}\textsf{creds by}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@txwan_wadd}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{on x}}$ </sub>
 
 <sub> ${\color{#FFFFFF}\textsf{and }}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@qichemiao}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{ on x}}$ </sub>
