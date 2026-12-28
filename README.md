@@ -4,9 +4,8 @@
 
 <img src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" width="300">
 
-<sub> [atabook](https://chiikawaop.atabook.org) ㅤ[strawpage](https://httpspombunsstrawpage.straw.page) </sub>
-
-<sub> [lovemail](https://lovemail4oomfs.straw.page) </sub>
+      <p align="center">
+      <a href="https://chiikawaop.atabook.org"><img height="17" src="https://file.garden/ay--j4PE-nGmAlZG/1000450555_pixian_ai.png" /></a>⠀<a href="https://httpspombunsstrawpage.straw.page"><img height="17" src="https://file.garden/ay--j4PE-nGmAlZG/1000450549_pixian_ai.png" /></a>⠀<a href="https://lovemail4oomfs.straw.page"><img height="17" src="https://file.garden/ay--j4PE-nGmAlZG/1000450556_pixian_ai.png" /></a>
 <br>
 
 <div align="center">
