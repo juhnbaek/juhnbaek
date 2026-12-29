@@ -11,6 +11,7 @@
 <a href="https://rentry.co/juhnbaek" rel="nofollow">rentry</a>　　　　　<a href="https://lovemail4oomfs.straw.page" rel="nofollow">lovemail</a><br>
          <img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" />
 
+<div align="center">
 <sub> ${\color{#FFFFFF}\textsf{creds by}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@txwan_wadd}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{on x}}$ </sub>
 
 <sub> ${\color{#FFFFFF}\textsf{and }}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@qichemiao}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{ on x}}$ </sub>
