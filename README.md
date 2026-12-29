@@ -12,24 +12,17 @@
          <img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" />
 
 <div align="center">
-<sub> ${\color{#FFFFFF}\textsf{creds by}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@txwan_wadd}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{on x}}$ </sub>
-
-<sub> ${\color{#FFFFFF}\textsf{and }}$ ㅤㅤ ${\color{#FFFFFF}\textsf{@qichemiao}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{ on x}}$ </sub>
-</table>
-
-<sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$
-<div align="center">
-  <table>
-    <tr>      
-      <td>
-<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450529_pixian_ai.png" width="250">
-</table>
-
 <sub> ${\color{#FFFFFF}\textsf{with}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{the}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{beautiful boy}}$ </sub>
 
 <sub> ${\color{#FFFFFF}\textsf{that i}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{met}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{made in china}}$ </sub>
 <br>
 
+<sub> creds by @txwan_wadd & qichemiao on x </sub>
+
+<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450529_pixian_ai.png" width="250">
+</table>
+
+<sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$
 <div align="center">
 <img src="https://file.garden/ay--j4PE-nGmAlZG/1000450488_pixian_ai.png" width="100">
 
