@@ -36,9 +36,6 @@
 [juminotown](https://github.com/juminotown) 
 [pt-of-christmas](https://github.com/PT-OF-CHRISTMAS)ㅤ[pt-fandom](https://github.com/pt-fandom)ㅤ[ponytown-collective](https://github.com/PonyTown-collective)ㅤ[pt-liminal-titles](https://github.com/PT-LIMINAL-TITLES)ㅤ[bug-town](https://githuh.com/bug-town) </sub>
 
-<sub> fictkin's / pt's red-haired shanks </sub>
-<br>
-
 <table>
     <tr>      
       <td>
