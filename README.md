@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=house%20of%20cards&color=000000"style="margin-bottom:5px;"/><br>
+ ![](https://komarev.com/ghpvc/?username=CATAL0G&color=000000&style=plastic&label=　　　　🂺　　　　)
 
 <sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
 
