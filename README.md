@@ -10,17 +10,13 @@
 <a href="https://chiikawaop.atabook.org" rel="nofollow">新book</a>　　　　　<a href="https://httpspombunsstrawpage.straw.page" rel="nofollow">strawpage</a><br>
 <a href="https://rentry.co/juhnbaek" rel="nofollow">rentry</a>　　　　　<a href="https://lovemail4oomfs.straw.page" rel="nofollow">lovemail</a><br>
 
+<div align="center">
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=you're+full+of+shit!)](https://git.io/typing-svg)
 
 <img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=you're+beautiful)](https://git.io/typing-svg)
-
-<div align="center">
-<sub> ${\color{#FFFFFF}\textsf{with}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{the}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{beautiful boy}}$ </sub>
-
-<sub> ${\color{#FFFFFF}\textsf{that i}}$ ㅤㅤ ${\color{#FFFFFF}\textsf{met}}$  ㅤㅤㅤ ${\color{#FFFFFF}\textsf{made in china}}$ </sub>
-<br>
 
 <sub> creds by @txwan_wadd on x </sub>
 </table>
