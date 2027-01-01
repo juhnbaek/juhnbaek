@@ -11,7 +11,6 @@
 <a href="https://rentry.co/juhnbaek" rel="nofollow">rentry</a>　　　　　<a href="https://lovemail4oomfs.straw.page" rel="nofollow">lovemail</a><br>
 
 <div align="center">
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=you're+full+of+shit!)](https://git.io/typing-svg)
 
 <img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" />
