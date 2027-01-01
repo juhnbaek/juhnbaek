@@ -2,6 +2,8 @@
 
  ![](https://komarev.com/ghpvc/?username=CATAL0G&color=000000&style=plastic&label=　　　　🂺　　　　)
 
+<sub> i'll remake dis later </sub>
+
 <sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
 
   <table>
