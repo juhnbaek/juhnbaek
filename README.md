@@ -15,7 +15,7 @@
 
 <img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/726225e3444abeda9066bad2060200b9.gif" />
 
-<sub> creds by @txwan_wadd on x </sub>
+<sub> xu shangchi's irl </sub>
 </table>
 
 <sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
