@@ -13,7 +13,7 @@
 <a href="https://chiikawaop.atabook.org" rel="nofollow">新book</a>　　　　　<a href="https://httpspombunsstrawpage.straw.page" rel="nofollow">strawpage</a><br>
 <a href="https://rentry.co/juhnbaek" rel="nofollow">rentry</a>　　　　　<a href="https://lovemail4oomfs.straw.page" rel="nofollow">lovemail</a><br>
 
-<img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/1000450527_pixian_ai.png" />
+<img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/726225e3444abeda9066bad2060200b9.gif" />
 
 <sub> creds by @txwan_wadd on x </sub>
 </table>
