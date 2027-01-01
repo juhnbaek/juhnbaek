@@ -22,9 +22,7 @@
 <img src="https://file.garden/ay--j4PE-nGmAlZG/1000450529_pixian_ai.png" width="250">
 </table>
 
-<sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$
-<div align="center">
-<img src="https://file.garden/ay--j4PE-nGmAlZG/1000450488_pixian_ai.png" width="100">
+<sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
 
 <div align="center">
 <details>
