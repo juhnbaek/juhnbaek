@@ -2,7 +2,7 @@
 
 <sub> i'll remake dis later </sub>
 
-  <img src="https://komarev.com/ghpvc/?username=CATAL0G&label=house%20of%20cards&color=000000"style="margin-bottom:5px;"/><br>
+<img src="https://komarev.com/ghpvc/?username=CATAL0G&label=house%20of%20cards&color=000000"style="margin-bottom:5px;"/><br>
 
 <sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
 
