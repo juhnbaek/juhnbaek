@@ -6,17 +6,13 @@
 ‎    
 
  ![](https://komarev.com/ghpvc/?username=CATAL0G&color=000000&style=plastic&label=　　　　🂺　　　　)
+<br>
 
-<sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
+<sub> wip </sub>
 
-  <table>
-    <tr>      
-      <td>
-        <div align="center">
+<div align="center">
 <a href="https://chiikawaop.atabook.org" rel="nofollow">新book</a>　　　　　<a href="https://httpspombunsstrawpage.straw.page" rel="nofollow">strawpage</a><br>
 <a href="https://rentry.co/juhnbaek" rel="nofollow">rentry</a>　　　　　<a href="https://lovemail4oomfs.straw.page" rel="nofollow">lovemail</a><br>
-
-<img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/726225e3444abeda9066bad2060200b9.gif" />
 
 <sub> ↓ pt's xu shangchi ↓ </sub>
 
