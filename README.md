@@ -13,7 +13,7 @@
 
 <img width="364" height="100%" src="https://file.garden/ay--j4PE-nGmAlZG/726225e3444abeda9066bad2060200b9.gif" />
 
-<sub> xu shangchi's irl </sub>
+<sub> [pt's xu shangchi](https://github.com/SPECTERS-PUPPETS) </sub>
 </table>
 
 <sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
