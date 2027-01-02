@@ -13,13 +13,12 @@
 <div align="center">
 <a href="https://chiikawaop.atabook.org" rel="nofollow">新book</a>　　　　　<a href="https://httpspombunsstrawpage.straw.page" rel="nofollow">strawpage</a><br>
 <a href="https://rentry.co/juhnbaek" rel="nofollow">rentry</a>　　　　　<a href="https://lovemail4oomfs.straw.page" rel="nofollow">lovemail</a><br>
+<br>
 
 <sub> ↓ pt's xu shangchi ↓ </sub>
 
 <sub> [pt-fandom](https://github.com/pt-fandom)ㅤㅤ[specters-puppets](https://github.com/SPECTERS-PUPPETS) </sub>ㅤ
 </table>
-
-<sub> ${\color{#FFFFFF}\textsf{࿐ᥫ᭡ꨄ}}$ </sub>
 ‎ 
 ‎   
 
